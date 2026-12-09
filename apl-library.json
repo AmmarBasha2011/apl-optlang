@@ -1,20 +1,20 @@
 {
-  "name": "optlang",
-  "package": "optlang",
-  "version": "1.0.0",
-  "title": "مكتبة optlang — مكتبة optlang للغة APL للغة APL",
-  "description": "مكتبة optlang للغة APL. كلمات عربية للغة APL تلف حزمة optlang.",
-  "entry": "optlang_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "optlang"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "optlang"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-optlang"
+ "name": "optlang",
+ "package": "optlang",
+ "version": "1.0.0",
+ "title": "مكتبة optlang للغة APL",
+ "description": "مكتبة optlang للغة APL. كلمات عربية للغة APL تلف حزمة optlang.",
+ "entry": "optlang_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "optlang"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "optlang"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-optlang"
 }
