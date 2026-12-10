@@ -3,7 +3,7 @@
  "package": "optlang",
  "version": "1.0.0",
  "title": "مكتبة optlang للغة APL",
- "description": "مكتبة optlang للغة APL. كلمات عربية للغة APL تلف حزمة optlang.",
+ "description": "صياغة مسائل التحسين وحلّها بأسماء عربية: القيود والمتغيّرات والواجهات.",
  "entry": "optlang_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
